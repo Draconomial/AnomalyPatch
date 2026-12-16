@@ -1,0 +1,665 @@
+{
+  "AtmosphericHeaterFactor": {
+    "AtmosphericHeaterFactor": {
+      "after": 0,
+      "extra": [
+        {
+          "changed": true,
+          "name": "Alert_NeedWarmClothes.MapWithMissingWarmClothes",
+          "transpiler": true
+        }
+      ],
+      "off": 0,
+      "on": -1
+    },
+    "operation": {
+      "DurationMs": 493,
+      "OperationId": "op_44095963e8e741938fe36925df4510a3",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "AvoidDreadLeather": {
+    "AvoidDreadLeather": {
+      "after": 0.55300003,
+      "extra": [
+        {
+          "changed": true,
+          "name": "JobGiver_OptimizeApparel.ApparelScoreRaw",
+          "transpiler": true
+        }
+      ],
+      "off": 0.55300003,
+      "on": 0.0053000036
+    },
+    "operation": {
+      "DurationMs": 328,
+      "OperationId": "op_6e4bb3c6adef4900b42117c4f393b586",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "CharacterHighlighting": {
+    "CharacterHighlighting": {
+      "after": {
+        "brightness": 0,
+        "glows": 1,
+        "highlight": false,
+        "player": false
+      },
+      "extra": [
+        {
+          "changed": true,
+          "name": "SilhouetteUtility.ShouldHighlightInt",
+          "transpiler": true
+        }
+      ],
+      "off": {
+        "brightness": 0,
+        "glows": 1,
+        "highlight": false,
+        "player": false
+      },
+      "on": {
+        "brightness": 0,
+        "glows": 1,
+        "highlight": true,
+        "player": false
+      }
+    },
+    "operation": {
+      "DurationMs": 929,
+      "OperationId": "op_88d985cf94c74dba9e7952f2186de94e",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "CreepJoinerLove": {
+    "CreepJoinerLove": {
+      "after": 0,
+      "extra": [
+        {
+          "changed": true,
+          "name": "Pawn_RelationsTracker.SecondaryLovinChanceFactor",
+          "transpiler": true
+        }
+      ],
+      "off": 0,
+      "on": 1
+    },
+    "operation": {
+      "DurationMs": 193,
+      "OperationId": "op_3b9ea24f32a34d188f73589b7d09b716",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "DangerousActivityLevels": {
+    "DangerousActivityLevels": {
+      "after": "Dangerous activity levels",
+      "extra": [
+        {
+          "changed": true,
+          "name": "Alert_DangerousActivity.GetLabel",
+          "transpiler": false
+        }
+      ],
+      "off": "Dangerous activity levels",
+      "on": "Dangerous activity levels: 95%"
+    },
+    "operation": {
+      "DurationMs": 291,
+      "OperationId": "op_d0f81202329f4a618f8dd705ceeb0202",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "DeathPallResurrectionSound": {
+    "DeathPallResurrectionSound": {
+      "after": "NegativeEvent",
+      "extra": [
+        {
+          "changed": true,
+          "name": "GameCondition_DeathPall.TryDoMessage",
+          "transpiler": true
+        }
+      ],
+      "off": "NegativeEvent",
+      "on": "SilentInput"
+    },
+    "operation": {
+      "DurationMs": 169,
+      "OperationId": "op_4ef850ab1559406795d07b2ac7d82db6",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "DontBlockDoors": {
+    "DontBlockDoors": {
+      "after": {
+        "changed": false,
+        "selected": "(10, 0, 8)"
+      },
+      "extra": [
+        {
+          "changed": true,
+          "name": "RCellFinder.IsGoodDestinationFor",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoThing",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoCell",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoCell",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "<>c__DisplayClass6_0.<GotoBuild>b__1",
+          "transpiler": true
+        }
+      ],
+      "off": {
+        "changed": false,
+        "selected": "(10, 0, 8)"
+      },
+      "on": {
+        "changed": true,
+        "selected": "(11, 0, 8)"
+      }
+    },
+    "operation": {
+      "DurationMs": 532,
+      "OperationId": "op_dcf7baafc54442d286cb96f1d4409b46",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "DontBlockPrisonDoors": {
+    "DontBlockPrisonDoors": {
+      "after": {
+        "changed": false,
+        "selected": "(19, 0, 8)"
+      },
+      "extra": [
+        {
+          "changed": true,
+          "name": "RCellFinder.IsGoodDestinationFor",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoThing",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoCell",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoCell",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "<>c__DisplayClass6_0.<GotoBuild>b__1",
+          "transpiler": true
+        }
+      ],
+      "off": {
+        "changed": false,
+        "selected": "(19, 0, 8)"
+      },
+      "on": {
+        "changed": true,
+        "selected": "(20, 0, 8)"
+      }
+    },
+    "operation": {
+      "DurationMs": 403,
+      "OperationId": "op_b0da9c392a9246b8a9578ee258b7a181",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "ExtractBioferriteByDefault": {
+    "ExtractBioferriteByDefault": {
+      "after": false,
+      "extra": [
+        {
+          "changed": true,
+          "name": "CompHoldingPlatformTarget.Notify_HeldOnPlatform",
+          "transpiler": false
+        }
+      ],
+      "off": false,
+      "on": true
+    },
+    "operation": {
+      "DurationMs": 384,
+      "OperationId": "op_6116efa3f0a646bbbdf2808406c22742",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "ForbidMonolithCorpses": {
+    "ForbidMonolithCorpses": {
+      "after": {
+        "forbidden": 0,
+        "total": 2
+      },
+      "extra": [
+        {
+          "changed": true,
+          "name": "GenStep_Monolith.GenerateMonolith",
+          "transpiler": true
+        }
+      ],
+      "off": {
+        "forbidden": 0,
+        "total": 2
+      },
+      "on": {
+        "forbidden": 1,
+        "total": 1
+      }
+    },
+    "operation": {
+      "DurationMs": 856,
+      "OperationId": "op_d6afed33486743a29ce43d4b9f56bf4b",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "InhumanPregnancyAttitude": {
+    "InhumanPregnancyAttitude": {
+      "after": true,
+      "extra": [
+        {
+          "changed": true,
+          "name": "ThoughtWorker_PregnancyAttitude.CurrentStateInternal",
+          "transpiler": false
+        }
+      ],
+      "off": true,
+      "on": false
+    },
+    "operation": {
+      "DurationMs": 1455,
+      "OperationId": "op_09c14f46ae8140b1982edeff6831a64f",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "LabyrinthClosing": {
+    "LabyrinthClosing": {
+      "after": {
+        "arrived": true,
+        "forbidden": false,
+        "home": false
+      },
+      "extra": [
+        {
+          "changed": true,
+          "name": "LabyrinthMapComponent.TeleportPawnsClosing",
+          "transpiler": true
+        }
+      ],
+      "off": {
+        "arrived": true,
+        "forbidden": false,
+        "home": false
+      },
+      "on": {
+        "arrived": true,
+        "forbidden": true,
+        "home": false
+      }
+    },
+    "operation": {
+      "DurationMs": 318,
+      "OperationId": "op_3e6e25c6fdb346188954f5d29f0a57c6",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "NoProjectNoStudy": {
+    "NoProjectNoStudy": {
+      "after": {
+        "canStudy": true,
+        "category": "Advanced"
+      },
+      "extra": [
+        {
+          "changed": true,
+          "name": "WorkGiver_DarkStudyInteract.HasJobOnThing",
+          "transpiler": false
+        }
+      ],
+      "off": {
+        "canStudy": true,
+        "category": "Advanced"
+      },
+      "on": {
+        "canStudy": false,
+        "category": "Advanced"
+      }
+    },
+    "operation": {
+      "DurationMs": 690,
+      "OperationId": "op_e8fddd6e0fc14dd5aa1e2874d7de2c71",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "PsychicRitualZoning": {
+    "PsychicRitualZoning": {
+      "after": false,
+      "extra": [
+        {
+          "changed": true,
+          "name": "Pawn_PlayerSettings.get_RespectsAllowedArea",
+          "transpiler": true
+        }
+      ],
+      "off": false,
+      "on": true
+    },
+    "operation": {
+      "DurationMs": 632,
+      "OperationId": "op_f39c395e55574d1e8d992a573c67ead0",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "RitualDialogSorting": {
+    "RitualDialogSorting": {
+      "after": false,
+      "extra": [
+        {
+          "changed": true,
+          "name": "PawnRoleSelectionWidgetBase`1.DrawRoleGroup",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "PawnRoleSelectionWidgetBase`1.DrawPawnList",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "PawnPsychicRitualRoleSelectionWidget..ctor",
+          "transpiler": false
+        }
+      ],
+      "off": false,
+      "on": true
+    },
+    "operation": {
+      "DurationMs": 324,
+      "OperationId": "op_80af9d04663b4c9790cebe357cac6080",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "RitualTargetsDontNeedRescue": {
+    "RitualTargetsDontNeedRescue": {
+      "after": true,
+      "extra": [
+        {
+          "changed": true,
+          "name": "Alert_ColonistNeedsRescuing.NeedsRescue",
+          "transpiler": false
+        }
+      ],
+      "off": true,
+      "on": false
+    },
+    "operation": {
+      "DurationMs": 482,
+      "OperationId": "op_243bb887cdb2481c8b919e9ca24777f5",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "StopSuppression": {
+    "StopSuppression": {
+      "after": {
+        "activity": 0.949977,
+        "calls": 0
+      },
+      "extra": [
+        {
+          "changed": true,
+          "name": "<>c__DisplayClass9_0.<TrySuppress>b__1",
+          "transpiler": true
+        }
+      ],
+      "off": {
+        "activity": 0.949977,
+        "calls": 0
+      },
+      "on": {
+        "activity": 0.949977,
+        "calls": 1
+      }
+    },
+    "operation": {
+      "DurationMs": 698,
+      "OperationId": "op_bf61f5220fa7492fa67c9dc8e6fdb380",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "xmlon": {
+    "enabled": [],
+    "operation": {
+      "DurationMs": 1865,
+      "OperationId": "op_12400cfb0f7b41abaf158345680561cc",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    },
+    "thoughts": {
+      "PregnancyEnded": 0,
+      "PregnancyTerminated": 0
+    }
+  },
+  "xmloff": {
+    "enabled": [
+      "InhumanPregnancyAttitude"
+    ],
+    "operation": {
+      "DurationMs": 133,
+      "OperationId": "op_794c98b437e24e9f8dfa3bc61e6745af",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    },
+    "thoughts": {
+      "PregnancyEnded": 1,
+      "PregnancyTerminated": 1
+    }
+  },
+  "xml": {
+    "enabled": [],
+    "operation": {
+      "DurationMs": 361,
+      "OperationId": "op_f41b99094f054c08863a20532ee85e3c",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    },
+    "thoughts": {
+      "PregnancyEnded": 0,
+      "PregnancyTerminated": 0
+    }
+  }
+}

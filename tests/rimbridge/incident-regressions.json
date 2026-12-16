@@ -1,0 +1,615 @@
+{
+  "baseline": {
+    "eligible": {
+      "DevourerWaterAssault": {
+        "can": false,
+        "points": 732.5182
+      },
+      "SightstealerArrival": {
+        "can": true,
+        "points": 732.5182
+      },
+      "UnnaturalDarkness": {
+        "can": true,
+        "points": 732.5182
+      }
+    },
+    "enabled": 0,
+    "letters": [],
+    "level": 2,
+    "maps": [
+      {
+        "IsPlayerHome": true,
+        "Label": "Westhaven",
+        "WealthTotal": 190866.33,
+        "colonists": 3,
+        "conditions": [],
+        "entities": [],
+        "points": 732.5182,
+        "uniqueID": 0
+      },
+      {
+        "IsPlayerHome": true,
+        "Label": "Eastwatch",
+        "WealthTotal": 1303.32,
+        "colonists": 1,
+        "conditions": [],
+        "entities": [],
+        "points": 35,
+        "uniqueID": 1
+      }
+    ],
+    "operation": {
+      "DurationMs": 272,
+      "OperationId": "op_4440059ff00e4a0ba295ed9368bbbbfb",
+      "Status": "Completed",
+      "Success": true
+    },
+    "patches": [
+      "IncidentWorker_SightstealerArrival.TryExecuteWorker",
+      "QuestNode_Root_SightstealerArrival.TestRunInt",
+      "QuestNode_Root_SightstealerArrival.RunInt",
+      "QuestNode_Root_UnnaturalDarkness.TestRunInt",
+      "QuestNode_Root_UnnaturalDarkness.RunInt"
+    ],
+    "quests": [],
+    "queue": "362143->HarbingerTreeSpawn, parms=(target=Map-0-PlayerHome) (in 0 ticks)\r\n",
+    "riverOcean": 0,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    },
+    "thought": false,
+    "worker": "IncidentWorker_DevourerWaterAssaultFix"
+  },
+  "ritual DevourerWaterAssault": {
+    "eligible": {
+      "DevourerWaterAssault": {
+        "can": false,
+        "points": 732.5182
+      },
+      "SightstealerArrival": {
+        "can": true,
+        "points": 732.5182
+      },
+      "UnnaturalDarkness": {
+        "can": true,
+        "points": 732.5182
+      }
+    },
+    "enabled": 0,
+    "letters": [],
+    "level": 2,
+    "maps": [
+      {
+        "IsPlayerHome": true,
+        "Label": "Westhaven",
+        "WealthTotal": 190866.33,
+        "colonists": 3,
+        "conditions": [],
+        "entities": [],
+        "points": 732.5182,
+        "uniqueID": 0
+      },
+      {
+        "IsPlayerHome": true,
+        "Label": "Eastwatch",
+        "WealthTotal": 1303.32,
+        "colonists": 1,
+        "conditions": [],
+        "entities": [],
+        "points": 35,
+        "uniqueID": 1
+      }
+    ],
+    "operation": {
+      "DurationMs": 49,
+      "OperationId": "op_bc400f1bb9f747cb8a3d42dc2028c9e4",
+      "Status": "Completed",
+      "Success": true
+    },
+    "patches": [
+      "IncidentWorker_SightstealerArrival.TryExecuteWorker",
+      "QuestNode_Root_SightstealerArrival.TestRunInt",
+      "QuestNode_Root_SightstealerArrival.RunInt",
+      "QuestNode_Root_UnnaturalDarkness.TestRunInt",
+      "QuestNode_Root_UnnaturalDarkness.RunInt"
+    ],
+    "pool": [
+      "HarbingerTreeProvoked",
+      "FleshbeastAttack",
+      "SightstealerArrival",
+      "ShamblerSwarmAnimals",
+      "SmallShamblerSwarm",
+      "ShamblerSwarm",
+      "ShamblerAssault",
+      "GhoulAttack",
+      "GorehulkAssault",
+      "DeathPall",
+      "PitGate",
+      "PitGate",
+      "FleshmassHeart",
+      "FleshmassHeart",
+      "ChimeraAssault",
+      "DevourerAssault",
+      "UnnaturalDarkness",
+      "UnnaturalDarkness",
+      "CreepJoinerJoin_Metalhorror",
+      "Nociosphere",
+      "BloodRain",
+      "WarpedObelisk_Mutator",
+      "WarpedObelisk_Duplicator",
+      "WarpedObelisk_Abductor",
+      "GoldenCubeArrival",
+      "UnnaturalCorpseArrival"
+    ],
+    "quests": [],
+    "queue": "362143->HarbingerTreeSpawn, parms=(target=Map-0-PlayerHome) (in 0 ticks)\r\n",
+    "riverOcean": 0,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    },
+    "thought": false,
+    "worker": "IncidentWorker_DevourerWaterAssaultFix"
+  },
+  "checksight": {
+    "eligible": {
+      "DevourerWaterAssault": {
+        "can": false,
+        "points": 732.51917
+      },
+      "SightstealerArrival": {
+        "can": true,
+        "points": 732.51917
+      },
+      "UnnaturalDarkness": {
+        "can": true,
+        "points": 732.51917
+      }
+    },
+    "enabled": 0,
+    "letters": [
+      "New research available",
+      "New research available",
+      "Quest available: Mechanoid Signal",
+      "Quest available: The Archonexus"
+    ],
+    "level": 2,
+    "maps": [
+      {
+        "IsPlayerHome": true,
+        "Label": "Westhaven",
+        "WealthTotal": 190866.33,
+        "colonists": 3,
+        "conditions": [],
+        "entities": [
+          "Sightstealer"
+        ],
+        "points": 732.51917,
+        "uniqueID": 0
+      },
+      {
+        "IsPlayerHome": true,
+        "Label": "Eastwatch",
+        "WealthTotal": 1303.32,
+        "colonists": 1,
+        "conditions": [],
+        "entities": [],
+        "points": 35,
+        "uniqueID": 1
+      }
+    ],
+    "operation": {
+      "DurationMs": 30,
+      "OperationId": "op_e255b164ebc648b7a4a912ccda3240ab",
+      "Status": "Completed",
+      "Success": true
+    },
+    "patches": [
+      "IncidentWorker_SightstealerArrival.TryExecuteWorker",
+      "QuestNode_Root_SightstealerArrival.TestRunInt",
+      "QuestNode_Root_SightstealerArrival.RunInt",
+      "QuestNode_Root_UnnaturalDarkness.TestRunInt",
+      "QuestNode_Root_UnnaturalDarkness.RunInt"
+    ],
+    "quests": [
+      {
+        "id": 4,
+        "parts": [
+          "QuestPart_PawnsArrive.mapParent=Westhaven",
+          "QuestPart_PawnsArrive.pawns=1",
+          "QuestPart_Letter.colonistsFromSignal=0",
+          "QuestPart_PawnsArrive.mapParent=Westhaven",
+          "QuestPart_PawnsArrive.pawns=3"
+        ],
+        "root": "SightstealerArrival"
+      }
+    ],
+    "riverOcean": 0,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 369091,
+      "timeSpeed": "Paused"
+    },
+    "thought": false,
+    "worker": "IncidentWorker_DevourerWaterAssaultFix"
+  },
+  "resultnight": {
+    "eligible": {
+      "DevourerWaterAssault": {
+        "can": false,
+        "points": 732.5203
+      },
+      "SightstealerArrival": {
+        "can": false,
+        "points": 732.5203
+      },
+      "UnnaturalDarkness": {
+        "can": false,
+        "points": 732.5203
+      }
+    },
+    "enabled": 0,
+    "execution": {
+      "forced": false,
+      "points": 732.5184,
+      "remaining": 0,
+      "riverOrOcean": 0,
+      "seed": "2",
+      "spawn": "(-1000, -1000, -1000)"
+    },
+    "letters": [
+      "New research available",
+      "Quest available: Mechanoid Signal",
+      "Quest available: The Archonexus",
+      "Dimming sky"
+    ],
+    "level": 2,
+    "maps": [
+      {
+        "IsPlayerHome": true,
+        "Label": "Westhaven",
+        "WealthTotal": 190866.33,
+        "colonists": 3,
+        "conditions": [
+          "UnnaturalDarkness"
+        ],
+        "entities": [],
+        "points": 732.5203,
+        "uniqueID": 0
+      },
+      {
+        "IsPlayerHome": true,
+        "Label": "Eastwatch",
+        "WealthTotal": 1303.32,
+        "colonists": 1,
+        "conditions": [],
+        "entities": [],
+        "points": 35,
+        "uniqueID": 1
+      }
+    ],
+    "operation": {
+      "DurationMs": 117,
+      "OperationId": "op_f3f550b38c9c4eaeaf3fde11ba9a5c4c",
+      "Status": "Completed",
+      "Success": true
+    },
+    "patches": [
+      "IncidentWorker_SightstealerArrival.TryExecuteWorker",
+      "QuestNode_Root_SightstealerArrival.TestRunInt",
+      "QuestNode_Root_SightstealerArrival.RunInt",
+      "QuestNode_Root_UnnaturalDarkness.TestRunInt",
+      "QuestNode_Root_UnnaturalDarkness.RunInt"
+    ],
+    "quests": [
+      {
+        "id": 4,
+        "parts": [
+          "QuestPart_Letter.colonistsFromSignal=0",
+          "QuestPart_GameCondition.mapParent=Westhaven",
+          "QuestPart_Letter.colonistsFromSignal=0",
+          "QuestPart_DarkenMap.mapParent=Westhaven",
+          "QuestPart_Letter.colonistsFromSignal=0",
+          "QuestPart_SpawnThing.mapParent=Westhaven",
+          "QuestPart_SpawnThing.mapParent=Westhaven",
+          "QuestPart_SpawnThing.mapParent=Westhaven",
+          "QuestPart_Noctoliths.points=732.5184",
+          "QuestPart_Noctoliths.mapParent=Westhaven",
+          "QuestPart_Incident.mapParent=Westhaven",
+          "QuestPart_Letter.colonistsFromSignal=0",
+          "QuestPart_DestroyAllThingsOfDef.mapParent=Westhaven",
+          "QuestPart_GiveMemoryToHumansOnMap.mapParent=Westhaven"
+        ],
+        "root": "UnnaturalDarkness"
+      }
+    ],
+    "queued": {
+      "FireTick": 369074,
+      "RetryDurationTicks": 0,
+      "forced": false,
+      "incident": "UnnaturalDarkness",
+      "points": 732.5184,
+      "target": "Westhaven"
+    },
+    "riverOcean": 0,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 369074,
+      "timeSpeed": "Paused"
+    },
+    "thought": false,
+    "worker": "IncidentWorker_DevourerWaterAssaultFix"
+  },
+  "enable": {
+    "eligible": {
+      "DevourerWaterAssault": {
+        "can": false,
+        "points": 732.5203
+      },
+      "SightstealerArrival": {
+        "can": false,
+        "points": 732.5203
+      },
+      "UnnaturalDarkness": {
+        "can": false,
+        "points": 732.5203
+      }
+    },
+    "enabled": 0,
+    "letters": [
+      "New research available",
+      "Quest available: Mechanoid Signal",
+      "Quest available: The Archonexus",
+      "Dimming sky"
+    ],
+    "level": 2,
+    "maps": [
+      {
+        "IsPlayerHome": true,
+        "Label": "Westhaven",
+        "WealthTotal": 190866.33,
+        "colonists": 3,
+        "conditions": [
+          "UnnaturalDarkness"
+        ],
+        "entities": [],
+        "points": 732.5203,
+        "uniqueID": 0
+      },
+      {
+        "IsPlayerHome": true,
+        "Label": "Eastwatch",
+        "WealthTotal": 1303.32,
+        "colonists": 1,
+        "conditions": [],
+        "entities": [],
+        "points": 35,
+        "uniqueID": 1
+      }
+    ],
+    "operation": {
+      "DurationMs": 23,
+      "OperationId": "op_6664f03f656e4407b7f1eb1b9cf7cd21",
+      "Status": "Completed",
+      "Success": true
+    },
+    "patches": [
+      "IncidentWorker_SightstealerArrival.TryExecuteWorker",
+      "QuestNode_Root_SightstealerArrival.TestRunInt",
+      "QuestNode_Root_SightstealerArrival.RunInt",
+      "QuestNode_Root_UnnaturalDarkness.TestRunInt",
+      "QuestNode_Root_UnnaturalDarkness.RunInt"
+    ],
+    "pending": 26,
+    "quests": [
+      {
+        "id": 4,
+        "parts": [
+          "QuestPart_Letter.colonistsFromSignal=0",
+          "QuestPart_GameCondition.mapParent=Westhaven",
+          "QuestPart_Letter.colonistsFromSignal=0",
+          "QuestPart_DarkenMap.mapParent=Westhaven",
+          "QuestPart_Letter.colonistsFromSignal=0",
+          "QuestPart_SpawnThing.mapParent=Westhaven",
+          "QuestPart_SpawnThing.mapParent=Westhaven",
+          "QuestPart_SpawnThing.mapParent=Westhaven",
+          "QuestPart_Noctoliths.points=732.5184",
+          "QuestPart_Noctoliths.mapParent=Westhaven",
+          "QuestPart_Incident.mapParent=Westhaven",
+          "QuestPart_Letter.colonistsFromSignal=0",
+          "QuestPart_DestroyAllThingsOfDef.mapParent=Westhaven",
+          "QuestPart_GiveMemoryToHumansOnMap.mapParent=Westhaven"
+        ],
+        "root": "UnnaturalDarkness"
+      }
+    ],
+    "riverOcean": 0,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 369074,
+      "timeSpeed": "Paused"
+    },
+    "thought": false,
+    "worker": "IncidentWorker_DevourerWaterAssaultFix"
+  },
+  "all": {
+    "eligible": {
+      "DevourerWaterAssault": {
+        "can": false,
+        "points": 732.5182
+      },
+      "SightstealerArrival": {
+        "can": true,
+        "points": 732.5182
+      },
+      "UnnaturalDarkness": {
+        "can": true,
+        "points": 732.5182
+      }
+    },
+    "enabled": 26,
+    "letters": [],
+    "level": 2,
+    "maps": [
+      {
+        "IsPlayerHome": true,
+        "Label": "Westhaven",
+        "WealthTotal": 190866.33,
+        "colonists": 3,
+        "conditions": [],
+        "entities": [],
+        "points": 732.5182,
+        "uniqueID": 0
+      },
+      {
+        "IsPlayerHome": true,
+        "Label": "Eastwatch",
+        "WealthTotal": 1303.32,
+        "colonists": 1,
+        "conditions": [],
+        "entities": [],
+        "points": 35,
+        "uniqueID": 1
+      }
+    ],
+    "operation": {
+      "DurationMs": 82,
+      "OperationId": "op_586923032e7444e4a63b4108ad33f4f8",
+      "Status": "Completed",
+      "Success": true
+    },
+    "patches": [
+      "AnomalyUtility.MakeUnnaturalCorpse",
+      "CompStudiable.PostPostMake",
+      "UnnaturalCorpseTracker.SpawnNewCorpse",
+      "Alert_ColonistNeedsRescuing.NeedsRescue",
+      "PawnRoleSelectionWidgetBase`1.DrawRoleGroup",
+      "PawnRoleSelectionWidgetBase`1.DrawPawnList",
+      "IncidentWorker_SightstealerArrival.TryExecuteWorker",
+      "QuestNode_Root_SightstealerArrival.TestRunInt",
+      "QuestNode_Root_SightstealerArrival.RunInt",
+      "QuestNode_Root_UnnaturalDarkness.TestRunInt",
+      "QuestNode_Root_UnnaturalDarkness.RunInt",
+      "Pawn_PlayerSettings.get_RespectsAllowedArea",
+      "WorkGiver_DarkStudyInteract.HasJobOnThing",
+      "LabyrinthMapComponent.TeleportPawnsClosing",
+      "ThoughtWorker_PregnancyAttitude.CurrentStateInternal",
+      "HorrorRelaxTransition.IsValidPocketMap",
+      "HorrorRelaxTransition.IsValidMap",
+      "MusicManagerPlay.get_DangerMusicMode",
+      "Alert_NeedHoldingPlatform.GetReport",
+      "FoodUtility.TryFindBestFoodSourceFor",
+      "FoodUtility.IsAcceptablePreyFor",
+      "GenStep_Monolith.GenerateMonolith",
+      "CaravanPawnsNeedsUtility.GetFoodScore",
+      "CompHoldingPlatformTarget.Notify_HeldOnPlatform",
+      "StatDrawEntry.ShouldDisplay",
+      "RCellFinder.IsGoodDestinationFor",
+      "Toils_Goto.GotoThing",
+      "Toils_Goto.GotoCell",
+      "Toils_Goto.GotoCell",
+      "<>c__DisplayClass6_0.<GotoBuild>b__1",
+      "Building_VoidMonolith.SpawnSetup",
+      "GameCondition_DeathPall.TryDoMessage",
+      "ColonistBar.CheckRecacheEntries",
+      "Alert_DangerousActivity.GetLabel",
+      "SilhouetteUtility.ShouldHighlightInt",
+      "MainTabWindow_Inspect.get_ShouldShowPaneContents",
+      "MainTabWindow_Inspect.DoPaneContents",
+      "JobGiver_OptimizeApparel.ApparelScoreRaw",
+      "Alert_NeedWarmClothes.MapWithMissingWarmClothes",
+      "CompActivity..ctor",
+      "<>c__DisplayClass9_0.<TrySuppress>b__1",
+      "PawnPsychicRitualRoleSelectionWidget..ctor",
+      "Pawn_RelationsTracker.SecondaryLovinChanceFactor"
+    ],
+    "quests": [],
+    "queue": "362143->HarbingerTreeSpawn, parms=(target=Map-0-PlayerHome) (in 0 ticks)\r\n",
+    "riverOcean": 0,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    },
+    "thought": true,
+    "worker": "IncidentWorker_DevourerWaterAssaultFix"
+  },
+  "behaviour": {
+    "door": {
+      "controlled": true,
+      "doorCheck": {
+        "bytes": 0,
+        "hits": 10000,
+        "ms": 0.1675
+      },
+      "first": "(123, 0, 131)",
+      "modCheck": {
+        "bytes": 640000,
+        "hits": 10000,
+        "ms": 26.1758
+      },
+      "off": false,
+      "on": true,
+      "reachable": false,
+      "reserved": true,
+      "room": true,
+      "second": "(121, 0, 131)"
+    },
+    "ghoul": {
+      "before": 1,
+      "deadOn": 1,
+      "off": true,
+      "on": false
+    },
+    "operation": {
+      "DurationMs": 836,
+      "OperationId": "op_5ad72b796715419ca4762d495481ca22",
+      "Status": "Completed",
+      "Success": true
+    },
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "wet": {
+    "operation": {
+      "DurationMs": 237,
+      "OperationId": "op_a383d06ad482489aa746adc945d244ee",
+      "Status": "Completed",
+      "Success": true
+    },
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362144,
+      "timeSpeed": "Paused"
+    },
+    "water": {
+      "cells": 169,
+      "dry": false,
+      "unmodified": true,
+      "wet": true
+    }
+  }
+}

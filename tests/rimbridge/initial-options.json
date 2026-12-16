@@ -1,0 +1,764 @@
+{
+  "matrix": {
+    "AtmosphericHeaterFactor": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "Alert_NeedWarmClothes.MapWithMissingWarmClothes",
+          "transpiler": true
+        }
+      ]
+    },
+    "AvoidDreadLeather": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "JobGiver_OptimizeApparel.ApparelScoreRaw",
+          "transpiler": true
+        }
+      ]
+    },
+    "BioferriteHarvesterMultipleSelection": {
+      "after": false,
+      "extra": [
+        {
+          "changed": true,
+          "name": "MainTabWindow_Inspect.get_ShouldShowPaneContents",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "MainTabWindow_Inspect.DoPaneContents",
+          "transpiler": false
+        }
+      ],
+      "off": false,
+      "on": true
+    },
+    "CharacterHighlighting": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "SilhouetteUtility.ShouldHighlightInt",
+          "transpiler": true
+        }
+      ]
+    },
+    "CreepJoinerLove": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "Pawn_RelationsTracker.SecondaryLovinChanceFactor",
+          "transpiler": true
+        }
+      ]
+    },
+    "DangerousActivityLevels": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "Alert_DangerousActivity.GetLabel",
+          "transpiler": false
+        }
+      ]
+    },
+    "DeadGhoulsInColonistBar": {
+      "after": false,
+      "extra": [
+        {
+          "changed": true,
+          "name": "ColonistBar.CheckRecacheEntries",
+          "transpiler": true
+        }
+      ],
+      "off": false,
+      "on": true
+    },
+    "DeathPallResurrectionSound": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "GameCondition_DeathPall.TryDoMessage",
+          "transpiler": true
+        }
+      ]
+    },
+    "DisableDisturbingVision": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "Building_VoidMonolith.SpawnSetup",
+          "transpiler": false
+        }
+      ]
+    },
+    "DontBlockDoors": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "RCellFinder.IsGoodDestinationFor",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoThing",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoCell",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoCell",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "<>c__DisplayClass6_0.<GotoBuild>b__1",
+          "transpiler": true
+        }
+      ]
+    },
+    "DontBlockPrisonDoors": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "RCellFinder.IsGoodDestinationFor",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoThing",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoCell",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoCell",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "<>c__DisplayClass6_0.<GotoBuild>b__1",
+          "transpiler": true
+        }
+      ]
+    },
+    "DontHideStats": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "StatDrawEntry.ShouldDisplay",
+          "transpiler": true
+        }
+      ]
+    },
+    "ExtractBioferriteByDefault": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "CompHoldingPlatformTarget.Notify_HeldOnPlatform",
+          "transpiler": false
+        }
+      ]
+    },
+    "FoodPriority": {
+      "after": 4,
+      "extra": [
+        {
+          "changed": true,
+          "name": "CaravanPawnsNeedsUtility.GetFoodScore",
+          "transpiler": false
+        }
+      ],
+      "off": 4,
+      "on": 4.2
+    },
+    "ForbidMonolithCorpses": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "GenStep_Monolith.GenerateMonolith",
+          "transpiler": true
+        }
+      ]
+    },
+    "GhoulHunting": {
+      "after": true,
+      "extra": [
+        {
+          "changed": true,
+          "name": "FoodUtility.TryFindBestFoodSourceFor",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "FoodUtility.IsAcceptablePreyFor",
+          "transpiler": false
+        }
+      ],
+      "off": true,
+      "on": false
+    },
+    "HoldingPlatformAlert": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "Alert_NeedHoldingPlatform.GetReport",
+          "transpiler": false
+        }
+      ]
+    },
+    "HorrorMusic": {
+      "after": true,
+      "extra": [
+        {
+          "changed": true,
+          "name": "HorrorRelaxTransition.IsValidPocketMap",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "HorrorRelaxTransition.IsValidMap",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "MusicManagerPlay.get_DangerMusicMode",
+          "transpiler": true
+        }
+      ],
+      "off": true,
+      "on": false
+    },
+    "InhumanPregnancyAttitude": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "ThoughtWorker_PregnancyAttitude.CurrentStateInternal",
+          "transpiler": false
+        }
+      ]
+    },
+    "LabyrinthClosing": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "LabyrinthMapComponent.TeleportPawnsClosing",
+          "transpiler": true
+        }
+      ]
+    },
+    "NoProjectNoStudy": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "WorkGiver_DarkStudyInteract.HasJobOnThing",
+          "transpiler": false
+        }
+      ]
+    },
+    "PsychicRitualZoning": {
+      "after": true,
+      "extra": [
+        {
+          "changed": true,
+          "name": "Pawn_PlayerSettings.get_RespectsAllowedArea",
+          "transpiler": true
+        }
+      ],
+      "off": true,
+      "on": true
+    },
+    "RitualDialogSorting": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "PawnRoleSelectionWidgetBase`1.DrawRoleGroup",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "PawnRoleSelectionWidgetBase`1.DrawPawnList",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "PawnPsychicRitualRoleSelectionWidget..ctor",
+          "transpiler": false
+        }
+      ]
+    },
+    "RitualTargetsDontNeedRescue": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "Alert_ColonistNeedsRescuing.NeedsRescue",
+          "transpiler": false
+        }
+      ]
+    },
+    "StopSuppression": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "<>c__DisplayClass9_0.<TrySuppress>b__1",
+          "transpiler": true
+        }
+      ]
+    },
+    "StudyAndSuppressByDefault": {
+      "after": false,
+      "extra": [
+        {
+          "changed": true,
+          "name": "AnomalyUtility.MakeUnnaturalCorpse",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "CompStudiable.PostPostMake",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "UnnaturalCorpseTracker.SpawnNewCorpse",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "CompActivity..ctor",
+          "transpiler": false
+        }
+      ],
+      "off": false,
+      "on": true
+    },
+    "operation": {
+      "DurationMs": 3120,
+      "OperationId": "op_00803ea1fe1d4551a6ed1195cca602d5",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "fixtures": {
+    "AtmosphericHeaterFactor": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "Alert_NeedWarmClothes.MapWithMissingWarmClothes",
+          "transpiler": true
+        }
+      ]
+    },
+    "AvoidDreadLeather": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "JobGiver_OptimizeApparel.ApparelScoreRaw",
+          "transpiler": true
+        }
+      ]
+    },
+    "BioferriteHarvesterMultipleSelection": {
+      "after": false,
+      "extra": [
+        {
+          "changed": true,
+          "name": "MainTabWindow_Inspect.get_ShouldShowPaneContents",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "MainTabWindow_Inspect.DoPaneContents",
+          "transpiler": false
+        }
+      ],
+      "off": false,
+      "on": true
+    },
+    "CharacterHighlighting": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "SilhouetteUtility.ShouldHighlightInt",
+          "transpiler": true
+        }
+      ]
+    },
+    "CreepJoinerLove": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "Pawn_RelationsTracker.SecondaryLovinChanceFactor",
+          "transpiler": true
+        }
+      ]
+    },
+    "DangerousActivityLevels": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "Alert_DangerousActivity.GetLabel",
+          "transpiler": false
+        }
+      ]
+    },
+    "DeadGhoulsInColonistBar": {
+      "after": false,
+      "extra": [
+        {
+          "changed": true,
+          "name": "ColonistBar.CheckRecacheEntries",
+          "transpiler": true
+        }
+      ],
+      "off": false,
+      "on": true
+    },
+    "DeathPallResurrectionSound": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "GameCondition_DeathPall.TryDoMessage",
+          "transpiler": true
+        }
+      ]
+    },
+    "DisableDisturbingVision": {
+      "after": {
+        "letters": 0,
+        "scheduled": 362133,
+        "stored": -99999
+      },
+      "extra": [
+        {
+          "changed": true,
+          "name": "Building_VoidMonolith.Tick",
+          "transpiler": true
+        }
+      ],
+      "off": {
+        "letters": 0,
+        "scheduled": 362133,
+        "stored": -99999
+      },
+      "on": {
+        "letters": 0,
+        "scheduled": 362133,
+        "stored": -99999
+      }
+    },
+    "DontBlockDoors": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "RCellFinder.IsGoodDestinationFor",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoThing",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoCell",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoCell",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "<>c__DisplayClass6_0.<GotoBuild>b__1",
+          "transpiler": true
+        }
+      ]
+    },
+    "DontBlockPrisonDoors": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "RCellFinder.IsGoodDestinationFor",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoThing",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoCell",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoCell",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "<>c__DisplayClass6_0.<GotoBuild>b__1",
+          "transpiler": true
+        }
+      ]
+    },
+    "DontHideStats": {
+      "after": false,
+      "extra": [
+        {
+          "changed": true,
+          "name": "StatDrawEntry.ShouldDisplay",
+          "transpiler": true
+        }
+      ],
+      "off": false,
+      "on": true
+    },
+    "ExtractBioferriteByDefault": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "CompHoldingPlatformTarget.Notify_HeldOnPlatform",
+          "transpiler": false
+        }
+      ]
+    },
+    "FoodPriority": {
+      "after": 4,
+      "extra": [
+        {
+          "changed": true,
+          "name": "CaravanPawnsNeedsUtility.GetFoodScore",
+          "transpiler": false
+        }
+      ],
+      "off": 4,
+      "on": 4.2
+    },
+    "ForbidMonolithCorpses": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "GenStep_Monolith.GenerateMonolith",
+          "transpiler": true
+        }
+      ]
+    },
+    "GhoulHunting": {
+      "after": true,
+      "extra": [
+        {
+          "changed": true,
+          "name": "FoodUtility.TryFindBestFoodSourceFor",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "FoodUtility.IsAcceptablePreyFor",
+          "transpiler": false
+        }
+      ],
+      "off": true,
+      "on": false
+    },
+    "HoldingPlatformAlert": {
+      "after": true,
+      "extra": [
+        {
+          "changed": true,
+          "name": "Alert_NeedHoldingPlatform.GetReport",
+          "transpiler": false
+        }
+      ],
+      "off": true,
+      "on": false
+    },
+    "HorrorMusic": {
+      "after": true,
+      "extra": [
+        {
+          "changed": true,
+          "name": "HorrorRelaxTransition.IsValidPocketMap",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "HorrorRelaxTransition.IsValidMap",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "MusicManagerPlay.get_DangerMusicMode",
+          "transpiler": true
+        }
+      ],
+      "off": true,
+      "on": false
+    },
+    "InhumanPregnancyAttitude": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "ThoughtWorker_PregnancyAttitude.CurrentStateInternal",
+          "transpiler": false
+        }
+      ]
+    },
+    "LabyrinthClosing": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "LabyrinthMapComponent.TeleportPawnsClosing",
+          "transpiler": true
+        }
+      ]
+    },
+    "NoProjectNoStudy": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "WorkGiver_DarkStudyInteract.HasJobOnThing",
+          "transpiler": false
+        }
+      ]
+    },
+    "PsychicRitualZoning": "Object reference not set to an instance of an object.",
+    "RitualDialogSorting": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "PawnRoleSelectionWidgetBase`1.DrawRoleGroup",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "PawnRoleSelectionWidgetBase`1.DrawPawnList",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "PawnPsychicRitualRoleSelectionWidget..ctor",
+          "transpiler": false
+        }
+      ]
+    },
+    "RitualTargetsDontNeedRescue": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "Alert_ColonistNeedsRescuing.NeedsRescue",
+          "transpiler": false
+        }
+      ]
+    },
+    "StopSuppression": {
+      "extra": [
+        {
+          "changed": true,
+          "name": "<>c__DisplayClass9_0.<TrySuppress>b__1",
+          "transpiler": true
+        }
+      ]
+    },
+    "StudyAndSuppressByDefault": {
+      "after": false,
+      "extra": [
+        {
+          "changed": true,
+          "name": "AnomalyUtility.MakeUnnaturalCorpse",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "CompStudiable.PostPostMake",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "UnnaturalCorpseTracker.SpawnNewCorpse",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "CompActivity..ctor",
+          "transpiler": false
+        }
+      ],
+      "off": false,
+      "on": true
+    },
+    "operation": {
+      "DurationMs": 3280,
+      "OperationId": "op_b9efbac02b8e4ea5a2036239d0ba5b57",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "vision": {
+    "DisableDisturbingVision": {
+      "after": {
+        "letters": 1,
+        "scheduled": 362133,
+        "stored": -99999
+      },
+      "extra": [
+        {
+          "changed": true,
+          "name": "Building_VoidMonolith.Tick",
+          "transpiler": true
+        }
+      ],
+      "off": {
+        "letters": 1,
+        "scheduled": 362133,
+        "stored": -99999
+      },
+      "on": {
+        "letters": 0,
+        "scheduled": 362133,
+        "stored": 362133
+      }
+    },
+    "operation": {
+      "DurationMs": 230,
+      "OperationId": "op_a36cb3b757844edcbe957d579ead2165",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  }
+}
