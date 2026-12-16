@@ -60,12 +60,6 @@ namespace AnomalyPatch.DontBlockDoors
             return best.IsValid;
         }
 
-        public static void GotoBestCell(LocalTargetInfo target, Pawn actor, PathEndMode mode)
-        {
-            if (TryAlternative(target, actor, out var cell)) actor.pather.StartPath(cell, PathEndMode.OnCell);
-            else actor.pather.StartPath(target, mode);
-        }
-
         public static bool HasTrap(this IntVec3 cell, Map map) => cell.GetEdifice(map)?.def.building?.isTrap == true;
     }
 }

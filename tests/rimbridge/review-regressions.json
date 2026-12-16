@@ -1,0 +1,139 @@
+{
+  "water-cache": {
+    "operation": {
+      "DurationMs": 1027,
+      "OperationId": "op_d40962399a004e49af8ed0f31700735b",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362144,
+      "timeSpeed": "Paused"
+    },
+    "waterCache": {
+      "firstDry": false,
+      "firstWet": true,
+      "inputsUnchanged": true,
+      "secondDry": false,
+      "secondWet": true
+    }
+  },
+  "DontBlockDoors": {
+    "DontBlockDoors": {
+      "after": {
+        "changed": false,
+        "selected": "(10, 0, 8)"
+      },
+      "extra": [
+        {
+          "changed": true,
+          "name": "RCellFinder.IsGoodDestinationFor",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoThing",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoCell",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoCell",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "<>c__DisplayClass6_0.<GotoBuild>b__1",
+          "transpiler": true
+        }
+      ],
+      "off": {
+        "changed": false,
+        "selected": "(10, 0, 8)"
+      },
+      "on": {
+        "changed": true,
+        "selected": "(11, 0, 8)"
+      }
+    },
+    "operation": {
+      "DurationMs": 935,
+      "OperationId": "op_359b11a208be4ebdafaf90fda3e8e362",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362144,
+      "timeSpeed": "Paused"
+    }
+  },
+  "DontBlockPrisonDoors": {
+    "DontBlockPrisonDoors": {
+      "after": {
+        "changed": false,
+        "selected": "(19, 0, 8)"
+      },
+      "extra": [
+        {
+          "changed": true,
+          "name": "RCellFinder.IsGoodDestinationFor",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoThing",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoCell",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoCell",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "<>c__DisplayClass6_0.<GotoBuild>b__1",
+          "transpiler": true
+        }
+      ],
+      "off": {
+        "changed": false,
+        "selected": "(19, 0, 8)"
+      },
+      "on": {
+        "changed": true,
+        "selected": "(20, 0, 8)"
+      }
+    },
+    "operation": {
+      "DurationMs": 691,
+      "OperationId": "op_3c9a9347df5440879be02dffd4f42481",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362144,
+      "timeSpeed": "Paused"
+    }
+  }
+}

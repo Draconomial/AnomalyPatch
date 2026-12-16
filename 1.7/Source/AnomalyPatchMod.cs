@@ -37,7 +37,7 @@ namespace AnomalyPatch
             {
                 if (!type.IsDefined(typeof(HarmonyPatch), false)) continue;
                 string name = type.Namespace.Substring(type.Namespace.LastIndexOf('.') + 1);
-                if (name != "QuestIncidentMapFix" &&
+                if (name != "QuestIncidentMapFix" && name != "DevourerWaterAssaultFix" &&
                     !(name == "DontBlockDoors" && AnomalyPatchSettings.DontBlockPrisonDoors))
                 {
                     var option = typeof(AnomalyPatchSettings).GetField(name);

@@ -18,6 +18,7 @@ namespace AnomalyPatch.DontBlockDoors
             if (peMode == PathEndMode.Touch)
             {
                 Toil toil = __result;
+                var original = toil.initAction;
                 toil.initAction = delegate ()
                 {
                     Pawn actor = toil.actor;
@@ -27,7 +28,10 @@ namespace AnomalyPatch.DontBlockDoors
                     {
                         dest = thing.SpawnedParentOrMe;
                     }
-                    DontBlockDoorsUtility.GotoBestCell(dest, actor, peMode);
+                    if (DontBlockDoorsUtility.TryAlternative(dest, actor, out var alternative))
+                        actor.pather.StartPath(alternative, PathEndMode.OnCell);
+                    else
+                        original?.Invoke();
                 };
             }
         }
@@ -43,16 +47,15 @@ namespace AnomalyPatch.DontBlockDoors
             if (peMode == PathEndMode.Touch)
             {
                 Toil toil = __result;
+                var original = toil.initAction;
                 toil.initAction = delegate ()
                 {
                     Pawn actor = toil.actor;
                     LocalTargetInfo target = actor.jobs.curJob.GetTarget(ind);
-                    if (actor.Position == target.Cell)
-                    {
-                        actor.jobs.curDriver.ReadyForNextToil();
-                        return;
-                    }
-                    DontBlockDoorsUtility.GotoBestCell(target, actor, peMode);
+                    if (DontBlockDoorsUtility.TryAlternative(target, actor, out var alternative))
+                        actor.pather.StartPath(alternative, PathEndMode.OnCell);
+                    else
+                        original?.Invoke();
                 };
             }
         }
@@ -68,15 +71,14 @@ namespace AnomalyPatch.DontBlockDoors
             if (peMode == PathEndMode.Touch)
             {
                 Toil toil = __result;
+                var original = toil.initAction;
                 toil.initAction = delegate ()
                 {
                     Pawn actor = toil.actor;
-                    if (actor.Position == cell)
-                    {
-                        actor.jobs.curDriver.ReadyForNextToil();
-                        return;
-                    }
-                    DontBlockDoorsUtility.GotoBestCell(cell, actor, peMode);
+                    if (DontBlockDoorsUtility.TryAlternative(cell, actor, out var alternative))
+                        actor.pather.StartPath(alternative, PathEndMode.OnCell);
+                    else
+                        original?.Invoke();
                 };
             }
         }
