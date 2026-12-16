@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-	<name>1trickPwnyta's Anomaly Patch</name>
+	<name>Anomaly Patch Continued</name>
 	<author>1trickPwnyta</author>
 	<packageId>anomalypatch.1trickPwnyta</packageId>
 	<modVersion>1.7.1</modVersion>
@@ -9,7 +9,11 @@
 		<li>1.6</li>
         <li>1.7</li>
 	</supportedVersions>
-	<description><![CDATA[This mod makes a handful of small tweaks to the Anomaly DLC that are intended to make the game a bit more enjoyable without changing the gameplay too much. In 1.7 the incident fixes are always active. All other tweaks start disabled. Choose them in Mod Options and restart RimWorld.
+	<description><![CDATA[A continuation of 1trickPwnyta's Anomaly Patch.
+
+If you have the original installed, unsubscribe from it or remove the local copy before enabling this version. Both versions share the same package ID.
+
+This mod makes a handful of small tweaks to the Anomaly DLC that are intended to make the game a bit more enjoyable without changing the gameplay too much. In 1.7 the incident fixes are always active. All other tweaks start disabled. Choose them in Mod Options and restart RimWorld.
 
 <size=18px><color=#5aa9d6>Anomaly incidents</color></size>
   &#8226; Pawn silhouettes (when zoomed out) are no longer hidden in unnatural darkness.
