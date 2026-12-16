@@ -18,8 +18,13 @@ namespace AnomalyPatch.DontBlockDoors
                 if (room == null || !room.ProperRoom) continue;
                 if (AnomalyPatchSettings.DontBlockPrisonDoors && room.IsPrisonCell) return true;
                 if (!AnomalyPatchSettings.DontBlockDoors) continue;
-                foreach (var thing in room.ContainedAndAdjacentThings)
-                    if (ThingRequestGroup.EntityHolder.Includes(thing.def)) return true;
+                // The room list deduplicates every thing in these regions. The
+                // indexed group answers the same presence check without scanning
+                // unrelated things such as chunks and construction blueprints.
+                var regions = room.Regions;
+                for (int i = 0; i < regions.Count; i++)
+                    if (regions[i].ListerThings.ThingsInGroup(ThingRequestGroup.EntityHolder).Count > 0)
+                        return true;
             }
             return false;
         }

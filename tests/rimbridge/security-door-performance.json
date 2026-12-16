@@ -1,0 +1,219 @@
+{
+  "game": "1.7.5014 rev1195",
+  "doorFixture": "Eight completed two-cell SecurityDoors in a containment room with granite chunks. Samples time repeated RCellFinder.IsGoodDestinationFor calls inside the game. Whole-frame time and blueprint-only performance were not measured.",
+  "before": {
+    "doorBench": {
+      "cells": 16,
+      "doors": 8,
+      "doorwayCells": 16,
+      "off": {
+        "accepted": 16,
+        "bytes": [
+          96,
+          40,
+          40,
+          40,
+          128,
+          40
+        ],
+        "callsPerSample": 4800,
+        "samples": [
+          2.1744,
+          2.3631,
+          2.4899,
+          2.105,
+          2.2216,
+          2.2001
+        ]
+      },
+      "offAgain": {
+        "accepted": 16,
+        "bytes": [
+          96,
+          40,
+          40,
+          40,
+          128,
+          40
+        ],
+        "callsPerSample": 4800,
+        "samples": [
+          1.6674,
+          1.9175,
+          1.5975,
+          1.5852,
+          1.5444,
+          1.537
+        ]
+      },
+      "on": {
+        "accepted": 0,
+        "bytes": [
+          307296,
+          307240,
+          307240,
+          307240,
+          307328,
+          307240
+        ],
+        "callsPerSample": 4800,
+        "samples": [
+          70.0458,
+          70.0048,
+          71.1334,
+          71.4898,
+          72.0915,
+          73.6872
+        ]
+      }
+    },
+    "operation": {
+      "DurationMs": 1695,
+      "OperationId": "op_28b5d9394eea46cd9a3a779f6b6d2119",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "after": {
+    "doorBench": {
+      "cells": 16,
+      "doors": 8,
+      "doorwayCells": 16,
+      "off": {
+        "accepted": 16,
+        "bytes": [
+          96,
+          40,
+          40,
+          40,
+          128,
+          40
+        ],
+        "callsPerSample": 4800,
+        "samples": [
+          3.5412,
+          3.6619,
+          3.1841,
+          3.14,
+          2.9913,
+          3.5517
+        ]
+      },
+      "offAgain": {
+        "accepted": 16,
+        "bytes": [
+          96,
+          40,
+          40,
+          40,
+          128,
+          40
+        ],
+        "callsPerSample": 4800,
+        "samples": [
+          2.8559,
+          2.6686,
+          2.65,
+          3.0679,
+          2.5274,
+          4.2587
+        ]
+      },
+      "on": {
+        "accepted": 0,
+        "bytes": [
+          307296,
+          307240,
+          307240,
+          307240,
+          307328,
+          307240
+        ],
+        "callsPerSample": 4800,
+        "samples": [
+          5.4914,
+          8.6935,
+          6.5302,
+          8.0059,
+          14.2653,
+          14.99
+        ]
+      }
+    },
+    "operation": {
+      "DurationMs": 1497,
+      "OperationId": "op_fcb57fb5893e413ca3131f5cd4c41da8",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "repair": {
+    "fixture": "SmallThruster on a test foundation, colonist starts adjacent. Directly started vanilla WorkGiver_Repair job and stepped 450 game ticks per arm. This does not identify the original reporter's maintenance job or mod interaction.",
+    "disabled": {
+      "operation": {
+        "DurationMs": 23,
+        "OperationId": "op_7549cc106d73459f915feab3565bc552",
+        "Status": "Completed",
+        "Success": true
+      },
+      "repair": {
+        "HitPoints": 245,
+        "MaxHitPoints": 250,
+        "pawnJob": "Repair",
+        "pawnPosition": "(9, 0, 9)",
+        "target": "Thing_SmallThruster48300",
+        "thrusterPosition": "(10, 0, 10)",
+        "tick": 362593
+      },
+      "restored": true,
+      "state": {
+        "hasCurrentGame": true,
+        "paused": true,
+        "programState": "Playing",
+        "tick": 362593,
+        "timeSpeed": "Paused"
+      }
+    },
+    "enabled": {
+      "operation": {
+        "DurationMs": 22,
+        "OperationId": "op_9df6a4a71ed44a03895d99040b0cb221",
+        "Status": "Completed",
+        "Success": true
+      },
+      "repair": {
+        "HitPoints": 245,
+        "MaxHitPoints": 250,
+        "pawnJob": "Repair",
+        "pawnPosition": "(9, 0, 9)",
+        "target": "Thing_SmallThruster48300",
+        "thrusterPosition": "(10, 0, 10)",
+        "tick": 363043
+      },
+      "restored": true,
+      "state": {
+        "hasCurrentGame": true,
+        "paused": true,
+        "programState": "Playing",
+        "tick": 363043,
+        "timeSpeed": "Paused"
+      }
+    }
+  }
+}
