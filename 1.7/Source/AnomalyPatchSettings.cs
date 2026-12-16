@@ -108,7 +108,8 @@ namespace AnomalyPatch
             Option(listing, nameof(GhoulHunting));
             Option(listing, nameof(FoodPriority));
             Option(listing, nameof(DeadGhoulsInColonistBar));
-            if (!AnomalyPatchMod.BigAndSmall) Option(listing, nameof(CreepJoinerLove));
+            if (!AnomalyPatchMod.UsesExternalRomanceRules) Option(listing, nameof(CreepJoinerLove));
+            else listing.Label("AnomalyPatch_ExternalRomanceRules".Translate());
 
             listing.Gap();
 

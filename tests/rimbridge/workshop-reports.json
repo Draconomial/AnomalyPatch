@@ -1,0 +1,138 @@
+{
+  "game": "1.7.5014",
+  "dependencies": {
+    "har": "b715c63",
+    "ratkin": "933001a (1.6 payload with test-only load-folder mapping)"
+  },
+  "beforeFix": {
+    "humanRatkin": 1,
+    "ratkinHuman": 1,
+    "enabledError": "InvalidProgramException in Pawn_RelationsTracker.SecondaryLovinChanceFactor: argument 2 of HasSameDefLabel is int."
+  },
+  "afterFix": {
+    "harMods": [
+      "erdelf.humanoidalienraces",
+      "solaris.ratkinracemod"
+    ],
+    "kind": "RK_PawnKind_Pilgrim",
+    "off": {
+      "creepRat": 0,
+      "humanCreep": 2.3,
+      "humanRat": 1,
+      "owners": [
+        "rimworld.erdelf.alien_race.main"
+      ],
+      "ratHuman": 1
+    },
+    "on": {
+      "creepRat": 0,
+      "humanCreep": 2.3,
+      "humanRat": 1,
+      "owners": [
+        "rimworld.erdelf.alien_race.main"
+      ],
+      "ratHuman": 1
+    },
+    "operation": {
+      "DurationMs": 662,
+      "OperationId": "op_00ac281528624e6f93f325438cd462dc",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "restoredRomance": {
+      "creepRat": 0,
+      "humanCreep": 2.3,
+      "humanRat": 1,
+      "owners": [
+        "rimworld.erdelf.alien_race.main"
+      ],
+      "ratHuman": 1
+    },
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "doorwayMicrobenchmark": {
+    "DontBlockDoors": {
+      "after": {
+        "bytes": 240792,
+        "calls": 1000,
+        "changed": false,
+        "ms": 13.7758
+      },
+      "extra": [
+        {
+          "changed": true,
+          "name": "RCellFinder.IsGoodDestinationFor",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoThing",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoCell",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "Toils_Goto.GotoCell",
+          "transpiler": false
+        },
+        {
+          "changed": true,
+          "name": "<>c__DisplayClass6_0.<GotoBuild>b__1",
+          "transpiler": true
+        }
+      ],
+      "off": {
+        "bytes": 227136,
+        "calls": 1000,
+        "changed": false,
+        "ms": 6.8688
+      },
+      "on": {
+        "bytes": 432408,
+        "calls": 1000,
+        "changed": false,
+        "ms": 33.0115
+      }
+    },
+    "operation": {
+      "DurationMs": 1627,
+      "OperationId": "op_c3a00e6d2d9247b885749feeedc68332",
+      "Status": "Completed",
+      "Success": true
+    },
+    "restored": true,
+    "state": {
+      "hasCurrentGame": true,
+      "paused": true,
+      "programState": "Playing",
+      "tick": 362143,
+      "timeSpeed": "Paused"
+    }
+  },
+  "ritual": {
+    "disabled": {
+      "sortControlsVisible": false
+    },
+    "enabled": {
+      "dialog": "Void provocation",
+      "redraws": 3,
+      "controls": [
+        "Sort by",
+        "Psychic sensitivity",
+        "Reverse"
+      ],
+      "roleChangesTested": false
+    }
+  }
+}

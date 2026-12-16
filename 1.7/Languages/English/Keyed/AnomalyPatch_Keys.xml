@@ -38,4 +38,5 @@
     <AnomalyPatch_Fixes>Always active — Unnatural darkness and sightstealers stay on the targeted map. Water assaults require a valid spawn site.</AnomalyPatch_Fixes>
     <AnomalyPatch_Optional>Optional changes take effect after restarting RimWorld.</AnomalyPatch_Optional>
     <AnomalyPatch_Reset>Turn off all optional changes</AnomalyPatch_Reset>
+    <AnomalyPatch_ExternalRomanceRules>Creepjoiner romance uses the active race framework's rules.</AnomalyPatch_ExternalRomanceRules>
 </LanguageData>

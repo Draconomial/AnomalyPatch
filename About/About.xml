@@ -75,6 +75,10 @@ ________________________________________________
 	]]></description>
 	<url>https://github.com/1trickPwnyta/AnomalyPatch</url>
 	<modDependencies>
+        <li>
+            <packageId>Ludeon.RimWorld.Anomaly</packageId>
+            <displayName>Anomaly</displayName>
+        </li>
 		<li>
 			<packageId>brrainz.harmony</packageId>
 			<displayName>Harmony</displayName>
